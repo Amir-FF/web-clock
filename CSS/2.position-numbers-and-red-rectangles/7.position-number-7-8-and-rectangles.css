@@ -1,0 +1,38 @@
+/* h */
+.h-7 {
+    width: 15px;
+    bottom: 46px;
+    left: 133px;
+}
+
+.h-8 {
+    width: 16px;
+    bottom: 127px;
+    left: 46px;
+}
+
+
+/* p and r */
+.p-7 {
+    bottom: 32.99px;
+    left: 124.07px;
+    width: 5.63px;
+    height: 7.98px;
+
+
+    .r-7 {
+        transform: rotate(30.06deg);
+    }
+}
+ 
+.p-8 {
+    bottom: 124.09px;
+    left: 32.98px;
+    width: 7.86px;
+    height: 5.84px;
+
+
+    .r-8 {
+        transform: rotate(59.98deg);
+    }
+}

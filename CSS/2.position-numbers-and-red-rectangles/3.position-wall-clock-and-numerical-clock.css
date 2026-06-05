@@ -1,0 +1,13 @@
+.wall-clock {
+    width: 500px;
+    height: 500px;
+    border-radius: 250px;
+    background-color: #333;
+    margin: auto;
+    position: relative;
+}
+
+.numerical-clock {
+    text-align: center;
+    font-size: 30px !important;
+}

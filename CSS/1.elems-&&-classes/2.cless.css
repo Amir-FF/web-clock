@@ -1,0 +1,50 @@
+.margin-top-50px-0 {
+    margin: 50px 0;
+}
+
+
+
+/*! unify-h */
+.unify-h {
+    position: absolute;
+    height: 30px;
+    text-align: center;
+    line-height: 30px;
+}
+
+
+/*! unify-r && unify-rm */
+.unify-r {
+    width: 2px;
+    height: 8px;
+    background-color: #f00;
+}
+
+.unify-rm {
+    width: 2px;
+    height: 8px;
+    background-color: #eee;
+}
+
+/* plus */
+.unify-r-3-and-6-and-9-and-12 {
+    position: absolute;
+}
+
+/* different */
+.unify-r-3-and-9 {
+    width: 8px;
+    height: 2px;
+    background-color: #f00;
+}
+
+
+/*! unify-p && unify-pm */
+.unify-p, .unify-pm {
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/*// the end  */
+

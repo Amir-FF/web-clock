@@ -1,0 +1,47 @@
+/* h */
+/* unify */
+.h-3, .h-6, .h-9 {
+    width: 16px;
+}
+
+
+.h-12 {
+    left: 236px;
+    top: 14px;
+    width: 27px;
+}
+
+.h-3 {
+    right: 14px;
+    top: 235px;
+}
+
+.h-6 {
+    left: 242px;
+    bottom: 14px;
+}
+
+.h-9 {
+    left: 14px;
+    top: 235px;
+}
+
+
+/* r */
+.r-12 {
+    left: 249px;
+}
+
+.r-6 {
+    bottom: 0;
+    left: 249px;
+}
+
+.r-3 {
+    right: 0;
+    top: 249px;
+}
+
+.r-9 {
+    top: 249px;
+}
